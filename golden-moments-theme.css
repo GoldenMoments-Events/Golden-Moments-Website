@@ -1,0 +1,89 @@
+
+/* Golden Moments Elegant Theme */
+
+body {
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  color: #2A2A2A;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #B78B3F, #E6C472);
+  padding: 18px 40px;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Navigation */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Section Titles */
+h1, h2, h3 {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  color: #B78B3F;
+  margin-top: 40px;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #B78B3F;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover, .btn:hover {
+  background-color: #946c31;
+}
+
+/* Cards / Content Blocks */
+.card {
+  border: 1px solid #E8D7A4;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 850px;
+  background: #FAF8F2;
+}
+
+/* Inputs & Forms */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #CBB88A;
+  border-radius: 6px;
+  margin-top: 8px;
+  margin-bottom: 18px;
+}
+input:focus, textarea:focus {
+  border-color: #B78B3F;
+  outline: none;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #E6C472, #B78B3F);
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: white;
+  font-size: 16px;
+}
